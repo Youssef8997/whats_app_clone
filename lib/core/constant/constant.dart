@@ -1,0 +1,140 @@
+import '../../features/home/domain/model/chat_model.dart';
+import '../helper/enums/message_status.dart';
+
+class Constant{
+static  const List<ChatModel> chatList = [
+    ChatModel(
+      name: "Alice Johnson",
+      userPhoto: "assets/images/user1.png",
+      lastMessage: "Hey, how are you?",
+      timeLastMessage: "09:45 AM",
+      status: MessageStatus.sent,
+      countMessagesNotRead: 2,
+    ),
+    ChatModel(
+      name: "Michael Smith",
+      userPhoto: "assets/images/user2.png",
+      lastMessage: "Let’s catch up tomorrow.",
+      timeLastMessage: "08:30 AM",
+      status: MessageStatus.delivered,
+      countMessagesNotRead: 0,
+    ),
+    ChatModel(
+      name: "Sophia Brown",
+      userPhoto: "assets/images/user3.png",
+      lastMessage: "Don’t forget the meeting.",
+      timeLastMessage: "07:15 AM",
+      status: MessageStatus.read,
+      countMessagesNotRead: 3,
+    ),
+    ChatModel(
+      name: "Daniel Lee",
+      userPhoto: "assets/images/user4.png",
+      lastMessage: "Got the documents, thanks!",
+      timeLastMessage: "Yesterday",
+      status: MessageStatus.sent,
+      countMessagesNotRead: 0,
+    ),
+    ChatModel(
+      name: "Emma Wilson",
+      userPhoto: "assets/images/user5.png",
+      lastMessage: "I’ll be there in 10 mins.",
+      timeLastMessage: "Yesterday",
+      status: MessageStatus.delivered,
+      countMessagesNotRead: 1,
+    ),
+    ChatModel(
+      name: "James Miller",
+      userPhoto: "assets/images/user6.png",
+      lastMessage: "Check your email please.",
+      timeLastMessage: "11:00 PM",
+      status: MessageStatus.read,
+      countMessagesNotRead: 0,
+    ),
+    ChatModel(
+      name: "Olivia Davis",
+      userPhoto: "assets/images/user7.png",
+      lastMessage: "Let’s go for dinner tonight.",
+      timeLastMessage: "10:20 PM",
+      status: MessageStatus.sent,
+      countMessagesNotRead: 4,
+    ),
+    ChatModel(
+      name: "William Garcia",
+      userPhoto: "assets/images/user8.png",
+      lastMessage: "Sounds good to me.",
+      timeLastMessage: "09:55 PM",
+      status: MessageStatus.delivered,
+      countMessagesNotRead: 0,
+    ),
+    ChatModel(
+      name: "Ava Martinez",
+      userPhoto: "assets/images/user9.png",
+      lastMessage: "Happy Birthday 🎉",
+      timeLastMessage: "09:00 PM",
+      status: MessageStatus.read,
+      countMessagesNotRead: 0,
+    ),
+    ChatModel(
+      name: "Benjamin Rodriguez",
+      userPhoto: "assets/images/user10.png",
+      lastMessage: "Where are you?",
+      timeLastMessage: "08:10 PM",
+      status: MessageStatus.sent,
+      countMessagesNotRead: 5,
+    ),
+    ChatModel(
+      name: "Charlotte Lopez",
+      userPhoto: "assets/images/user11.png",
+      lastMessage: "Thanks for your help!",
+      timeLastMessage: "07:40 PM",
+      status: MessageStatus.read,
+      countMessagesNotRead: 0,
+    ),
+    ChatModel(
+      name: "Lucas Hernandez",
+      userPhoto: "assets/images/user12.png",
+      lastMessage: "Let’s start the project.",
+      timeLastMessage: "06:25 PM",
+      status: MessageStatus.delivered,
+      countMessagesNotRead: 2,
+    ),
+    ChatModel(
+      name: "Amelia Gonzalez",
+      userPhoto: "assets/images/user13.png",
+      lastMessage: "Can we reschedule?",
+      timeLastMessage: "05:30 PM",
+      status: MessageStatus.sent,
+      countMessagesNotRead: 1,
+    ),
+    ChatModel(
+      name: "Henry Clark",
+      userPhoto: "assets/images/user14.png",
+      lastMessage: "Good morning ☀️",
+      timeLastMessage: "04:10 PM",
+      status: MessageStatus.read,
+      countMessagesNotRead: 0,
+    ),
+    ChatModel(
+      name: "Mia Lewis",
+      userPhoto: "assets/images/user15.png",
+      lastMessage: "See you soon!",
+      timeLastMessage: "03:00 PM",
+      status: MessageStatus.delivered,
+      countMessagesNotRead: 0,
+    ),
+  ];
+static final List<Map<String, String>> statuses = [
+  {"name": "Loma", "image": "https://via.placeholder.com/150"},
+  {"name": "Tarek Beka", "image": "https://via.placeholder.com/150"},
+  {"name": "Momen Mahrgnat", "image": "https://via.placeholder.com/150"},
+];
+
+static final List<Map<String, String>> channels = [
+  {"title": "Jobs in Egypt \"حاسبات\"", "subtitle": "فرصة قوية لمدربين البرمجة 🚀"},
+  {"title": "The Job Yard Kuwait", "subtitle": "مطلوب #للتوظيف داخل الكويت"},
+  {"title": "Ahmed Hemeda", "subtitle": "https://www.linkedin.com"},
+  {"title": "شركة تراست جروب للتوظيف", "subtitle": "Video"},
+  {"title": "WhatsApp", "subtitle": "That’s So Us: Squad Goals It"},
+];
+}
